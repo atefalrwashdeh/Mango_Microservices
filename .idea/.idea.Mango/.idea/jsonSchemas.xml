@@ -14,6 +14,9 @@
                   <Item>
                     <option name="path" value="Mango.Services.CouponAPI/appsettings.json" />
                   </Item>
+                  <Item>
+                    <option name="path" value="Mango.Services.OrderAPI/appsettings.json" />
+                  </Item>
                 </list>
               </option>
             </SchemaInfo>
